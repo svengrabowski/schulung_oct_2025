@@ -1,6 +1,5 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
-import { RecipeListComponent } from '@recipe/exports';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatMenuModule } from '@angular/material/menu';
 import { MatIconModule } from '@angular/material/icon';
@@ -10,7 +9,6 @@ import { MatButtonModule } from '@angular/material/button';
     selector: 'app-root',
     imports: [
         RouterOutlet,
-        RecipeListComponent,
         MatToolbarModule,
         MatMenuModule,
         MatIconModule,
