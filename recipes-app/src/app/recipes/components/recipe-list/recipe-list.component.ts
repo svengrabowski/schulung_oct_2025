@@ -4,10 +4,9 @@ import { RecipeService } from '../../services/recipe.service';
 import { toSignal } from '@angular/core/rxjs-interop';
 
 @Component({
-  selector: 'app-recipe-list',
-  standalone: true,
-  imports: [RecipeListItemComponent],
-  templateUrl: './recipe-list.component.html'
+    selector: 'app-recipe-list',
+    imports: [RecipeListItemComponent],
+    templateUrl: './recipe-list.component.html'
 })
 export class RecipeListComponent {
   protected recipes = toSignal(inject(RecipeService).getAllRecipes());

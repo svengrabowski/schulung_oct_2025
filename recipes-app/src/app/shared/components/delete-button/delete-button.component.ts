@@ -6,13 +6,12 @@ import { filter } from "rxjs";
 import { MatButton } from "@angular/material/button";
 
 @Component({
-  selector: 'app-delete-button',
-  standalone: true,
-  imports: [
-    MatIcon,
-    MatButton
-  ],
-  templateUrl: './delete-button.component.html'
+    selector: 'app-delete-button',
+    imports: [
+        MatIcon,
+        MatButton
+    ],
+    templateUrl: './delete-button.component.html'
 })
 export class DeleteButtonComponent {
   public withConfirm = input<boolean>(false);

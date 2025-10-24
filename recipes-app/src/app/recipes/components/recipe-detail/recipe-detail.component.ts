@@ -14,20 +14,19 @@ import { MatIcon } from "@angular/material/icon";
 import { MatAnchor, MatButton } from "@angular/material/button";
 
 @Component({
-  selector: 'app-recipe-detail',
-  standalone: true,
-  imports: [
-    RecipeInfoListComponent,
-    RecipeIngredientListComponent,
-    RecipePreparationComponent,
-    MatDivider,
-    DeleteButtonComponent,
-    RouterLink,
-    MatIcon,
-    MatButton,
-    MatAnchor
-  ],
-  templateUrl: './recipe-detail.component.html'
+    selector: 'app-recipe-detail',
+    imports: [
+        RecipeInfoListComponent,
+        RecipeIngredientListComponent,
+        RecipePreparationComponent,
+        MatDivider,
+        DeleteButtonComponent,
+        RouterLink,
+        MatIcon,
+        MatButton,
+        MatAnchor
+    ],
+    templateUrl: './recipe-detail.component.html'
 })
 export class RecipeDetailComponent {
   public recipeId = input.required<string>();

@@ -9,15 +9,14 @@ import {
 import {MatButton} from "@angular/material/button";
 
 @Component({
-  selector: 'app-dialog',
-  standalone: true,
-  imports: [
-    MatDialogContent,
-    MatDialogActions,
-    MatDialogClose,
-    MatButton
-  ],
-  templateUrl: './dialog.component.html'
+    selector: 'app-dialog',
+    imports: [
+        MatDialogContent,
+        MatDialogActions,
+        MatDialogClose,
+        MatButton
+    ],
+    templateUrl: './dialog.component.html'
 })
 export class DialogComponent {
   protected dialogData = inject(MAT_DIALOG_DATA);

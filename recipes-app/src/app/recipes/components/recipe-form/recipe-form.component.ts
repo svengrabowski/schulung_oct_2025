@@ -32,23 +32,22 @@ import {
 } from "../../models/recipe-form.model";
 
 @Component({
-  selector: 'app-recipe-form',
-  standalone: true,
-  imports: [
-    MatFormField,
-    MatInput,
-    MatLabel,
-    ReactiveFormsModule,
-    MatButton,
-    MatError,
-    FormErrorComponent,
-    MatOption,
-    MatSelect,
-    MatIcon,
-    CdkTextareaAutosize,
-    MatIconButton,
-  ],
-  templateUrl: './recipe-form.component.html'
+    selector: 'app-recipe-form',
+    imports: [
+        MatFormField,
+        MatInput,
+        MatLabel,
+        ReactiveFormsModule,
+        MatButton,
+        MatError,
+        FormErrorComponent,
+        MatOption,
+        MatSelect,
+        MatIcon,
+        CdkTextareaAutosize,
+        MatIconButton,
+    ],
+    templateUrl: './recipe-form.component.html'
 })
 export class RecipeFormComponent {
   public recipeId = input<string>();

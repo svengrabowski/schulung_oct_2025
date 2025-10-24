@@ -8,10 +8,9 @@ import { DatePipe } from "@angular/common";
 import { RouterLink } from "@angular/router";
 
 @Component({
-  selector: 'app-recipe-list-item',
-  standalone: true,
-  imports: [MatCardModule, MatButtonModule, MatDividerModule, MatGridListModule, DatePipe, RouterLink],
-  templateUrl: './recipe-list-item.component.html'
+    selector: 'app-recipe-list-item',
+    imports: [MatCardModule, MatButtonModule, MatDividerModule, MatGridListModule, DatePipe, RouterLink],
+    templateUrl: './recipe-list-item.component.html'
 })
 export class RecipeListItemComponent {
   public recipe = input.required<Recipe>();
