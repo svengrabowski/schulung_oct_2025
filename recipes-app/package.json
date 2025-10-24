@@ -30,6 +30,7 @@
     "@angular/build": "^20.3.7",
     "@angular/cli": "^20.3.7",
     "@angular/compiler-cli": "^20.3.7",
+    "@ngneat/spectator": "^22.0.0",
     "@types/jest": "^30.0.0",
     "jest": "^29.7.0",
     "typescript": "~5.8.3"
